@@ -1,10 +1,9 @@
 const Navbar = ()=>{
     return(
-        <nav>
-            <ul>
-                <li>Home</li>
-                <li>About</li>
-
+        <nav className="navbar">
+            <ul className="navbar-ul">
+                <li className="navbar-ul-li">Home</li>
+                <li className="navbar-ul-li">About</li>
             </ul>
         </nav>
     )

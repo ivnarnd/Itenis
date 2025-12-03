@@ -1,7 +1,9 @@
+import icon from '../assets/icon.svg';
 const Header = () => {
     return (
-        <header>
-            <h1>Tenis</h1>
+        <header className='header'>
+            <img src={icon} alt="logo de itenis" className='header-logo'/>
+            <h1 className='header-h1'>Itenis</h1>
         </header>
     )
 }
